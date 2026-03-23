@@ -1,0 +1,98 @@
+# Etiquetas geográficas para el mapa de Islas Shetland del Sur
+# Estas etiquetas complementan los datos del KML con topónimos regionales
+
+# ── Islas principales ────────────────────────────────────────────────────
+islas:
+  - nombre: "Isla Rey Jorge"
+    nombre_en: "King George Island"
+    latitude: -62.05
+    longitude: -58.70
+    tipo: isla_principal
+    mostrar: true
+    prioridad: 10
+
+  - nombre: "Isla Livingston"
+    nombre_en: "Livingston Island"
+    latitude: -62.60
+    longitude: -60.50
+    tipo: isla_principal
+    mostrar: true
+    prioridad: 10
+
+  - nombre: "Isla Decepción"
+    nombre_en: "Deception Island"
+    latitude: -62.97
+    longitude: -60.65
+    tipo: isla_principal
+    mostrar: false
+    prioridad: 10
+
+  - nombre: "Isla Greenwich"
+    nombre_en: "Greenwich Island"
+    latitude: -62.50
+    longitude: -59.75
+    tipo: isla_principal
+    mostrar: false
+    prioridad: 9
+
+  - nombre: "Isla Robert"
+    nombre_en: "Robert Island"
+    latitude: -62.40
+    longitude: -59.45
+    tipo: isla_principal
+    mostrar: true
+    prioridad: 8
+
+  - nombre: "Isla Nelson"
+    nombre_en: "Nelson Island"
+    latitude: -62.30
+    longitude: -59.00
+    tipo: isla_principal
+    mostrar: false
+    prioridad: 8
+
+# ── Cuerpos de agua ──────────────────────────────────────────────────────
+aguas:
+  - nombre: "Estrecho de Bransfield"
+    nombre_en: "Bransfield Strait"
+    latitude: -63.10
+    longitude: -59.50
+    tipo: cuerpo_agua
+    mostrar: true
+    prioridad: 10
+    rotacion: -15
+
+  - nombre: "Estrecho de Drake"
+    nombre_en: "Drake Passage"
+    latitude: -61.50
+    longitude: -59.00
+    tipo: cuerpo_agua
+    mostrar: false
+    prioridad: 10
+    rotacion: 0
+
+# ── Bahías y penínsulas ─────────────────────────────────────────────────
+rasgos:
+  - nombre: "Bahía Maxwell"
+    nombre_en: "Maxwell Bay"
+    latitude: -62.22
+    longitude: -58.90
+    tipo: peninsula
+    mostrar: true
+    prioridad: 6
+
+  - nombre: "Bahía Fildes"
+    nombre_en: "Fildes Bay"
+    latitude: -62.20
+    longitude: -58.97
+    tipo: peninsula
+    mostrar: true
+    prioridad: 6
+
+  - nombre: "Península Fildes"
+    nombre_en: "Fildes Peninsula"
+    latitude: -62.21
+    longitude: -58.96
+    tipo: peninsula
+    mostrar: false
+    prioridad: 5

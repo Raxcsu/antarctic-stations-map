@@ -1,0 +1,33 @@
+# Data
+data/
+
+# Scripts
+scripts/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+.eggs/
+venv/
+.venv/
+env/
+
+# Outputs (mantener solo el mapa final PNG para el README)
+outputs/
+!outputs/png/
+!outputs/png/mapa_shetland_del_sur.png
+
+# IDE
+.vscode/
+.idea/
+*.swp
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Jupyter
+.ipynb_checkpoints/

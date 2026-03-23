@@ -1,0 +1,79 @@
+# Estilos cartográficos para mapa científico antártico
+# Paleta: blanco, negro y escalas de grises
+
+map:
+  figsize: [10, 10]
+  dpi: 300
+  background: "#FFFFFF"
+
+land:
+  facecolor: "#B0B0B0"
+  edgecolor: "#333333"
+  linewidth: 0.5
+
+ocean:
+  facecolor: "#FFFFFF"
+
+coastline:
+  color: "#333333"
+  linewidth: 0.4
+
+points:
+  marker: "o"
+  size: 30
+  facecolor: "#1A1A1A"
+  edgecolor: "#000000"
+  linewidth: 0.5
+  zorder: 5
+
+labels:
+  isla_principal:
+    fontsize: 9
+    fontweight: "bold"
+    color: "#000000"
+    style: "normal"
+    transform: "upper"
+  peninsula:
+    fontsize: 7
+    fontweight: "normal"
+    color: "#333333"
+    style: "italic"
+  cuerpo_agua:
+    fontsize: 7
+    fontweight: "normal"
+    color: "#555555"
+    style: "italic"
+    letterspacing: 0.15
+  estacion:
+    fontsize: 6.5
+    fontweight: "normal"
+    color: "#1A1A1A"
+    style: "normal"
+  codigo:
+    fontsize: 5.5
+    fontweight: "bold"
+    color: "#333333"
+
+scalebar:
+  length_km: 50
+  location: "lower left"
+  fontsize: 7
+  color: "#000000"
+
+north_arrow:
+  location: "upper right"
+  fontsize: 10
+  color: "#000000"
+
+inset:
+  position: [0.02, 0.02, 0.25, 0.25]  # [left, bottom, width, height]
+  land_color: "#B0B0B0"
+  ocean_color: "#FFFFFF"
+  extent_color: "#D32F2F"
+  extent_linewidth: 1.5
+  border_linewidth: 0.8
+
+export:
+  png_dpi: 300
+  tiff_dpi: 600
+  pdf_dpi: 300
