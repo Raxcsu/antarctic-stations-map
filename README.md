@@ -2,7 +2,7 @@
 
 Pipeline reproducible en Python para generar mapas cartograficos de calidad cientifica (publication-ready) a partir de datos KML de estaciones de investigacion antarticas.
 
-![Mapa de las Islas Shetland del Sur](outputs/png/mapa_shetland_del_sur.png)
+![Mapa de las Islas Shetland del Sur](mapa_output.png)
 
 ## Stack
 
