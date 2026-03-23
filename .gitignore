@@ -17,8 +17,6 @@ env/
 
 # Outputs (mantener solo el mapa final PNG para el README)
 outputs/
-!outputs/png/
-!outputs/png/mapa_shetland_del_sur.png
 
 # IDE
 .vscode/
