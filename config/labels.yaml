@@ -24,7 +24,7 @@ islas:
     latitude: -62.97
     longitude: -60.65
     tipo: isla_principal
-    mostrar: false
+    mostrar: true
     prioridad: 10
 
   - nombre: "Isla Greenwich"
@@ -32,7 +32,7 @@ islas:
     latitude: -62.50
     longitude: -59.75
     tipo: isla_principal
-    mostrar: false
+    mostrar: true
     prioridad: 9
 
   - nombre: "Isla Robert"
@@ -48,7 +48,7 @@ islas:
     latitude: -62.30
     longitude: -59.00
     tipo: isla_principal
-    mostrar: false
+    mostrar: true
     prioridad: 8
 
 # ── Cuerpos de agua ──────────────────────────────────────────────────────
